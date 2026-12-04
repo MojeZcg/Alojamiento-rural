@@ -116,7 +116,7 @@ const jsonLd = {
   petsAllowed: false,
   checkinTime: "14:00",
   checkoutTime: "11:00",
-  priceRange: "$110,000 ARS por noche",
+  priceRange: "$125,000 ARS por noche",
 };
 
 export default function RootLayout({

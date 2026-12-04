@@ -252,7 +252,7 @@ export default function Home() {
           </p>
           <div className="mb-6 sm:mb-8">
             <p className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 sm:mb-4">
-              $110,000/noche
+              $125,000/noche
             </p>
             <p className="text-base sm:text-lg text-stone-300 px-4">
               Incluye todas las comodidades y servicios
