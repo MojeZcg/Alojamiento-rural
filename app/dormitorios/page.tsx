@@ -4,7 +4,7 @@ import DormitoriosClient from "./DormitoriosClient";
 export const metadata: Metadata = {
   title: "Habitaciones",
   description:
-    "Habitación matrimonial y familiar con WiFi, TV por cable, aire acondicionado y pileta al aire libre. Hasta 6 personas. $110,000/noche en San Rafael, Mendoza.",
+    "Habitación matrimonial y familiar con WiFi, TV por cable, aire acondicionado y pileta al aire libre. Hasta 6 personas. $125,000/noche en San Rafael, Mendoza.",
   alternates: {
     canonical: "https://www.alojamientorural.com.ar/dormitorios",
   },
